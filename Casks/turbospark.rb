@@ -1,6 +1,6 @@
 cask "turbospark" do
-  version "0.11.0"
-  sha256 "66b6c0fc533d39ca83e186db652983bba19c286ee5e1c4e5ca6572d46cb337ab"
+  version "0.12.0"
+  sha256 "493b3c13da6b27013abd775511d4afb698ca06c05661543981ee48e4ceb259ed"
 
   url "https://github.com/whit3rabbit/turbospark/releases/download/v#{version}/TurboSpark-#{version}-arm64.dmg"
   name "TurboSpark"
