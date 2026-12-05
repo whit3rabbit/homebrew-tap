@@ -1,6 +1,6 @@
 cask "turbospark-cli" do
-  version "0.13.0"
-  sha256 "2cbc921d8e9a03152c287de9ea1df30b7410b6ae16e6eec8c9a04f01fee3436d"
+  version "0.14.0"
+  sha256 "b492b08f4dc21ba6e413581a5b3fca1ce5f9c043e6534ffb316a2cd779fe91a0"
 
   url "https://github.com/whit3rabbit/turbospark/releases/download/v#{version}/turbospark-#{version}-macos-arm64.zip"
   name "turbospark command-line tools"
