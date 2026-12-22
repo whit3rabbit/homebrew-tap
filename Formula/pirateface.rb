@@ -4,28 +4,28 @@
 class Pirateface < Formula
   desc "Unofficial Rust port of the Pirate Face CLI: Hugging Face models over BitTorrent"
   homepage "https://github.com/whit3rabbit/pirateface-rs"
-  version "0.4.0"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/whit3rabbit/pirateface-rs/releases/download/v#{version}/pirateface-#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "5fe447643b86faecb04d7d1ed5beb848865afd0c0f8cc7ca5e37128f87bb63d1"
+      sha256 "228bf8264eac56ffda64f094094cfb258820dff49fbe7daa4450264ce4a1f107"
     end
     on_intel do
       url "https://github.com/whit3rabbit/pirateface-rs/releases/download/v#{version}/pirateface-#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "317f12d500c7958fe8b015276210b76dda19e01aa989cb6f81ba9672881557b8"
+      sha256 "0a6f46efce52ea2cdae2cfc4c2b88dbe2bbb523dde3d68298714bddacf4d35df"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/whit3rabbit/pirateface-rs/releases/download/v#{version}/pirateface-#{version}-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "0e87c6badd10182a4bd4ad2a92bfa5c980a123d218295d9aad6d22b2da1fb4ff"
+      sha256 "80f901d43e0347aa75179237451ca480dc996462976ff0b397f769a7271996c8"
     end
     on_intel do
       url "https://github.com/whit3rabbit/pirateface-rs/releases/download/v#{version}/pirateface-#{version}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "c3722926855d71e83d2ab0183bff109e76a10781810e682c0276ab1ae55275c5"
+      sha256 "052d9866a3f775d28ca19ab3b80925f20b8fd59794c956946ad81448a3864113"
     end
   end
 
