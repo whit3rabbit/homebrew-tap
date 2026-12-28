@@ -2,9 +2,9 @@
 cask "bundsh" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.0.5"
-  sha256 arm:   "a11d22b4444492c65ead3c3887bee8abecc229614d59039e427b5533a2429669",
-         intel: "d3a42f91ceba3bf2c12c55fb80c855f6688b5772d6ef24af8347a6ea2a60c96d"
+  version "0.0.6"
+  sha256 arm:   "e31259d571066bddfc4c9716119c7dcd93619ea2a711b688a26af4203fbd88d8",
+         intel: "17d228cb7b4ef9608079c2940966e00fb0872317288269081bf3f1545a8252d0"
 
   url "https://github.com/whit3rabbit/oh-my-bundsh/releases/download/v#{version}/bundsh-#{version}-macos-#{arch}.zip"
   name "Oh My BunDSH"
